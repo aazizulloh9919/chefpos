@@ -1,0 +1,14 @@
+workflows:
+  ios-capacitor:
+    name: iOS Capacitor Build
+
+    environment:
+      node: 20
+
+    scripts:
+      - npm install
+      - npm run build
+      - npx cap sync ios
+
+    artifacts:
+      - ios/App/build/**/*.ipa
