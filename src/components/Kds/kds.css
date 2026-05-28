@@ -1,0 +1,521 @@
+.kds-container {
+    padding: 16px;
+    background: #f5f5f5;
+    min-height: 100vh;
+}
+
+.kds-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-left: 10px;
+}
+
+.kds-header h1 {
+    font-size: 25px;
+    color: #333;
+    margin: 0;
+    font-family: inter;
+}
+
+.mark-all-btn {
+    padding: 8px 16px;
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.mark-all-btn:hover {
+    background: #059669;
+}
+
+/* Табы с горизонтальной прокруткой для мобильных */
+.kds-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e5e7eb;
+    
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+    
+    
+}
+
+.kds-tabs::-webkit-scrollbar {
+    height: 4px;
+}
+
+.tabb {
+    padding: 10px 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #6b7280;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.tabb.active {
+    color: #ff6b35;
+    font-weight: 600;
+}
+
+.tabb.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ff6b35;
+}
+
+.orders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+    margin-left: 20px;
+}
+
+.kds-card {
+    
+   
+    background: white;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.order-number {
+    font-weight: 600;
+    font-size: 15px;
+    color: #333;
+    font-family: inter;
+}
+
+.delivery-badge,
+.takeaway-badge {
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.delivery-badge {
+    background: #3b82f6;
+    color: white;
+}
+
+.takeaway-badge {
+    background: #f59e0b;
+    color: white;
+}
+
+.order-time {
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+.card-items {
+    margin-bottom: 14px;
+}
+
+.order-item {
+    display: flex;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-family: inter;
+}
+
+.item-qty {
+    font-weight: 600;
+    color: #ff6b35;
+    min-width: 36px;
+    font-size: 14px;
+}
+
+.item-name {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.card-footer {
+    padding-top: 10px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.status-btn {
+    width: 100%;
+    padding: 12px 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+    min-height: 48px;
+    /* удобная зона для нажатия */
+}
+
+.start-btn {
+    background: #f59e0b;
+    color: white;
+}
+
+.start-btn:active {
+    background: #d97706;
+}
+
+.ready-btn {
+    background: #10b981;
+    color: white;
+}
+
+.ready-btn:active {
+    background: #059669;
+}
+
+.complete-btn {
+    background: #6b7280;
+    color: white;
+}
+
+.complete-btn:active {
+    background: #4b5563;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #9ca3af;
+    font-size: 30px;
+    grid-column: 1 / -1;
+    margin-top: 200px;
+}
+
+.kds-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.spinner {
+    width: 36px;
+    height: 36px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #ff6b35;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 12px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ----- Адаптация для телефонов (ширина ≤ 480px) ----- */
+@media (max-width: 480px) {
+    .kds-container {
+        padding: 12px;
+    }
+
+    .kds-header {
+        margin-bottom: 16px;
+    }
+
+    .kds-header h1 {
+        font-size: 18px;
+        font-family: inter;
+    }
+
+    .mark-all-btn {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .tab {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .orders-grid {
+        gap: 12px;
+    }
+
+    .kds-card {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .order-number {
+        font-size: 14px;
+    }
+
+    .delivery-badge,
+    .takeaway-badge {
+        font-size: 10px;
+        padding: 2px 6px;
+    }
+
+    .order-time {
+        font-size: 10px;
+    }
+
+    .order-item {
+        padding: 6px 0;
+        gap: 8px;
+    }
+
+    .item-qty {
+        font-size: 13px;
+        min-width: 32px;
+    }
+
+    .item-name {
+        font-size: 13px;
+    }
+
+    .status-btn {
+        padding: 10px;
+        font-size: 13px;
+        min-height: 44px;
+        border-radius: 8px;
+    }
+
+    .empty-state {
+        padding: 32px 16px;
+        font-size: 13px;
+    }
+}
+
+/* Планшеты и узкие десктопы (до 768px) */
+@media (max-width: 768px) {
+    .orders-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kds-container {
+        padding: 16px;
+    }
+
+    .tab {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+/* Уведомления */
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notifications-belll {
+    position: relative;
+    background: #A8894F;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+
+
+.bell-icon {
+    font-size: 20px;
+    color: #061c15;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #e74c3c;
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notifications-panel {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    width: 320px;
+    background: #0f2a22;
+    border: 1px solid #1f2a24;
+    border-radius: 12px;
+    z-index: 100;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #1f2a24;
+}
+
+.notifications-header h3 {
+    color: #A8894F;
+    margin: 0;
+}
+
+.notifications-header button {
+    background: none;
+    border: none;
+    color: #7a8f87;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.notifications-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.notification-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px 15px;
+    border-bottom: 1px solid #1f2a24;
+    cursor: pointer;
+}
+
+.notification-item:hover {
+    background: #1a3a30;
+}
+
+.notification-item.unread {
+    background: rgba(168, 137, 79, 0.1);
+}
+
+.notification-icon {
+    font-size: 18px;
+}
+
+.notification-content p {
+    margin: 0 0 5px;
+    color: white;
+    font-size: 13px;
+}
+
+.notification-content small {
+    color: #7a8f87;
+    font-size: 10px;
+}
+
+.no-notifications {
+    text-align: center;
+    padding: 30px;
+    color: #7a8f87;
+}
+
+/* Toast уведомления */
+.order-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #A8894F;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    z-index: 1000;
+    animation: slideInRight 0.3s ease;
+}
+
+.order-toast.hide {
+    animation: slideOutRight 0.3s ease;
+}
+
+.toast-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toast-icon {
+    font-size: 18px;
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+}
+
+/* Адаптация для телефона */
+@media (max-width: 768px) {
+    .notifications-panel {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+    }
+    
+    .header-buttons {
+        gap: 10px;
+    }
+    
+    .notifications-belll {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .bell-icon {
+        font-size: 16px;
+    }
+}

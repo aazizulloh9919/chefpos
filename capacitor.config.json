@@ -1,0 +1,15 @@
+{
+  "appId": "com.restomanager.staff",
+  "appName": "RestoManager Staff",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#667eea"
+    }
+  }
+}

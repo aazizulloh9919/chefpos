@@ -1,0 +1,702 @@
+/* Report.css - Mobile Friendly Version (No Dark Mode) */
+
+.report-container {
+    padding: 30px;
+    background: #f5f7fa;
+    min-height: 100vh;
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.report-header h1 {
+    font-size: 24px;
+    color: #1a2e26;
+    margin: 0;
+    font-weight: 600;
+    font-family: inter;
+}
+
+.period-selector {
+    display: flex;
+    gap: 12px;
+    background: white;
+    padding: 4px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    flex-wrap: wrap;
+}
+
+.period-btn {
+    padding: 8px 24px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    color: #666;
+    font-family: inter;
+}
+
+.period-btn.active {
+    background: #1a5c3e;
+    color: white;
+}
+
+.period-btn:hover:not(.active) {
+    background: #f0f0f0;
+}
+
+.report-actions {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.export-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.export-pdf-btn,
+.export-excel-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.export-pdf-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.export-pdf-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+.export-excel-btn {
+    background: #10b981;
+    color: white;
+}
+
+.export-excel-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.stat-icon.green {
+    background: #1a5c3e20;
+    color: #1a5c3e;
+}
+
+.stat-icon.blue {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.stat-icon.orange {
+    background: #fff3e0;
+    color: #ff6b35;
+}
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-label {
+    display: block;
+    font-size: 14px;
+    color: #8b8b8b;
+    margin-bottom: 8px;
+    font-family: inter;
+}
+
+.stat-value {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a2e26;
+    margin-bottom: 8px;
+    font-family: inter;
+}
+
+.stat-growth {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 4px 10px;
+    font-family: inter;
+    border-radius: 20px;
+}
+
+.stat-growth.positive {
+    background: #1a5c3e20;
+    color: #1a5c3e;
+}
+
+.stat-growth.negative {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.stat-growth svg {
+    font-size: 12px;
+}
+
+/* Топ продукты */
+.top-products {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.top-products h3 {
+    font-size: 18px;
+    color: #1a2e26;
+    margin: 0 0 20px 0;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.products-list {
+    margin-top: 0;
+}
+
+.product-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    transition: background 0.2s;
+}
+
+.product-item:hover {
+    background: #f8fafc;
+}
+
+.product-rank {
+    font-size: 20px;
+    font-weight: bold;
+    color: #f59e0b;
+    width: 40px;
+}
+
+.product-name {
+    flex: 1;
+    font-weight: 500;
+    color: #1a2e26;
+}
+
+.product-quantity {
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* График */
+.chart-container {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.chart-container h3{
+    font-family: roboto;
+}
+
+.chart-header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0f0;
+    font-family: inter;
+}
+
+.chart-header h3 {
+    font-size: 18px;
+    color: #1a2e26;
+    margin: 0;
+    font-weight: 600;
+}
+
+.chart {
+    margin-bottom: 20px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.chart-bars {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    min-height: 280px;
+    padding: 10px 0;
+}
+
+.chart-bar-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.chart-bar {
+    width: 100%;
+    max-width: 50px;
+    background: #1a5c3e;
+    border-radius: 12px 12px 4px 4px;
+    position: relative;
+    transition: all 0.3s;
+    min-height: 4px;
+    cursor: pointer;
+}
+
+.chart-bar:hover {
+    background: #2d7a56;
+    transform: scaleX(1.05);
+}
+
+.bar-value {
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #666;
+    white-space: nowrap;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.bar-label {
+    font-size: 13px;
+    color: #8b8b8b;
+    text-align: center;
+    font-weight: 500;
+}
+
+.chart-time-axis {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.chart-time-axis span {
+    font-size: 12px;
+    color: #999;
+    flex: 1;
+    text-align: center;
+}
+
+/* Загрузка */
+.report-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #f5f7fa;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid #e0e0e0;
+    border-top: 3px solid #1a5c3e;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 16px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ========== МОБИЛЬНАЯ АДАПТАЦИЯ ========== */
+
+/* Планшеты */
+@media (max-width: 1024px) {
+    .report-container {
+        padding: 24px;
+    }
+
+    .stats-grid {
+        gap: 16px;
+    }
+
+    .stat-value {
+        font-size: 24px;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .chart-bars {
+        gap: 12px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 768px) {
+    .report-container {
+        padding: 16px;
+    }
+
+    .report-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .report-header h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .period-selector {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .period-btn {
+        padding: 6px 16px;
+        font-size: 12px;
+    }
+
+    .report-actions {
+        justify-content: center;
+    }
+
+    .export-buttons {
+        gap: 8px;
+    }
+
+    .export-pdf-btn,
+    .export-excel-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    /* Статистика - 1 колонка на телефонах */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+
+    .stat-card {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .stat-value {
+        font-size: 22px;
+    }
+
+    .stat-label {
+        font-size: 13px;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .stat-growth {
+        font-size: 11px;
+        padding: 2px 8px;
+    }
+
+    /* Топ продукты */
+    .top-products {
+        padding: 16px;
+        margin-bottom: 16px;
+    }
+
+    .top-products h3 {
+        font-size: 16px;
+        margin-bottom: 16px;
+        font-family: sans serif;
+    }
+
+    .product-item {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .product-rank {
+        font-size: 16px;
+        width: 30px;
+    }
+
+    .product-name {
+        font-size: 13px;
+    }
+
+    .product-quantity {
+        font-size: 12px;
+    }
+
+    /* График */
+    .chart-container {
+        padding: 16px;
+    }
+
+    .chart-header h3 {
+        font-size: 16px;
+    }
+
+    .chart-bars {
+        gap: 8px;
+        min-width: 500px;
+        min-height: 240px;
+    }
+
+    .chart-bar-wrapper {
+        gap: 8px;
+    }
+
+    .bar-value {
+        font-size: 9px;
+        top: -22px;
+    }
+
+    .bar-label {
+        font-size: 10px;
+    }
+
+    .chart-time-axis {
+        margin-top: 16px;
+        padding-top: 16px;
+    }
+
+    .chart-time-axis span {
+        font-size: 9px;
+    }
+}
+
+/* Очень маленькие телефоны (до 380px) */
+@media (max-width: 380px) {
+    .report-container {
+        padding: 12px;
+    }
+
+    .report-header h1 {
+        font-size: 18px;
+    }
+
+    .period-btn {
+        padding: 4px 12px;
+        font-size: 11px;
+    }
+
+    .export-pdf-btn,
+    .export-excel-btn {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    .stat-card {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .stat-value {
+        font-size: 20px;
+    }
+
+    .stat-label {
+        font-size: 12px;
+    }
+
+    .product-item {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .product-rank {
+        width: 25px;
+    }
+
+    .product-name {
+        width: 100%;
+        order: 2;
+    }
+
+    .product-quantity {
+        order: 3;
+    }
+}
+
+/* Планшеты в альбомной ориентации */
+@media (min-width: 769px) and (max-width: 1024px) and (orientation: landscape) {
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+    }
+
+    .report-container {
+        padding: 20px;
+    }
+}
+
+/* Телефоны в альбомной ориентации */
+@media (max-width: 768px) and (orientation: landscape) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .report-header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .report-header h1 {
+        font-size: 18px;
+    }
+
+    .period-selector {
+        order: 2;
+    }
+
+    .report-actions {
+        order: 3;
+        width: 100%;
+    }
+
+    .chart-bars {
+        min-width: 400px;
+    }
+}
+
+/* Touch improvements */
+@media (hover: none) and (pointer: coarse) {
+
+    .period-btn:active,
+    .export-pdf-btn:active,
+    .export-excel-btn:active,
+    .stat-card:active,
+    .product-item:active {
+        transform: scale(0.98);
+        transition: transform 0.1s;
+    }
+
+    .period-btn,
+    .export-pdf-btn,
+    .export-excel-btn,
+    .stat-card,
+    .product-item,
+    .chart-bar {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+/* Анимации */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-card,
+.top-products,
+.chart-container {
+    animation: fadeInUp 0.3s ease;
+}
+
+/* Улучшенная читаемость на мобильных */
+@media (max-width: 768px) {
+    .stat-value {
+        letter-spacing: -0.5px;
+    }
+
+    .product-name {
+        line-height: 1.3;
+    }
+}

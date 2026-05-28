@@ -1,0 +1,488 @@
+/* Обёртка */
+.wkr_dash {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+    background: linear-gradient(135deg, #061c15 0%, #0a2a1f 100%);
+    min-height: 100vh;
+}
+
+/* Header */
+.wkr_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.wkr_dash_title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #A8894F;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.title-icon {
+    font-size: 28px;
+    color: #A8894F;
+}
+
+.restaurant-name {
+    font-size: 18px;
+    color: #7a8f87;
+    background: rgba(168, 137, 79, 0.15);
+    padding: 8px 20px;
+    border-radius: 30px;
+}
+
+/* Карточка профиля */
+.wkr_prof_card {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 28px;
+    background: linear-gradient(135deg, rgba(15, 42, 34, 0.95) 0%, rgba(10, 30, 24, 0.95) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(168, 137, 79, 0.25);
+    border-radius: 24px;
+    margin-bottom: 28px;
+    transition: all 0.3s ease;
+}
+
+.wkr_prof_card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(168, 137, 79, 0.5);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Аватар */
+.wkr_prof_avatar {
+    position: relative;
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #A8894F;
+}
+
+.avatar-default {
+    width: 100%;
+    height: 100%;
+    color: #A8894F;
+}
+
+.upload-avatar-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #A8894F;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    opacity: 0;
+    transform: scale(0);
+    color: #061c15;
+}
+
+.upload-avatar-btn.show {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.upload-avatar-btn:hover {
+    transform: scale(1.15);
+    background: #c49f5c;
+}
+
+/* Профиль детали */
+.wkr_prof_details {
+    flex: 1;
+}
+
+.wkr_prof_name {
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 8px 0;
+}
+
+.wkr_prof_role {
+    font-size: 14px;
+    color: #A8894F;
+    display: inline-block;
+    background: rgba(168, 137, 79, 0.15);
+    padding: 6px 16px;
+    border-radius: 30px;
+    border: 1px solid rgba(168, 137, 79, 0.3);
+}
+
+/* Статистика */
+.wkr_stats_box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-bottom: 28px;
+}
+
+.wkr_stat_item {
+    background: linear-gradient(135deg, rgba(15, 42, 34, 0.9) 0%, rgba(10, 30, 24, 0.9) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(168, 137, 79, 0.2);
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.wkr_stat_item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(168, 137, 79, 0.4);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.wkr_stat_label {
+    font-size: 16px;
+    color: #cbd5e1;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stat-icon {
+    font-size: 20px;
+    color: #A8894F;
+}
+
+.wkr_stat_value {
+    font-size: 36px;
+    font-weight: 800;
+    color: #A8894F;
+}
+
+/* Уровень */
+.wkr_level_box {
+    background: linear-gradient(135deg, rgba(15, 42, 34, 0.9) 0%, rgba(10, 30, 24, 0.9) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(168, 137, 79, 0.2);
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.wkr_level_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.wkr_level_header span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+}
+
+.level-icon {
+    color: #A8894F;
+    font-size: 20px;
+}
+
+.wkr_level_next {
+    color: #A8894F;
+    font-size: 14px;
+    background: rgba(168, 137, 79, 0.15);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.wkr_progress_bar {
+    height: 10px;
+    background: rgba(31, 42, 36, 0.8);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.wkr_progress_fill {
+    height: 100%;
+    background: linear-gradient(90deg, #A8894F, #f0c674);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.wkr_level_remaining {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.wkr_level_max {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #2ecc71;
+    font-weight: 600;
+}
+
+.star-icon {
+    color: #f39c12;
+}
+
+/* Заказы */
+.wkr_orders_box {
+    background: linear-gradient(135deg, rgba(15, 42, 34, 0.9) 0%, rgba(10, 30, 24, 0.9) 100%);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(168, 137, 79, 0.2);
+    border-radius: 24px;
+    padding: 28px;
+}
+
+.wkr_orders_title {
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 24px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.wkr_no_orders {
+    text-align: center;
+    padding: 50px;
+    color: #7a8f87;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+}
+
+.wkr_orders_list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wkr_order_item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(168, 137, 79, 0.15);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.wkr_order_item:hover {
+    border-color: rgba(168, 137, 79, 0.4);
+    transform: translateX(5px);
+}
+
+.wkr_order_id {
+    font-weight: 700;
+    color: #A8894F;
+    font-family: monospace;
+}
+
+.wkr_order_date {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.wkr_order_amount {
+    font-weight: 600;
+    color: white;
+}
+
+.wkr_order_status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.wkr_order_status.pending {
+    background: rgba(243, 156, 18, 0.15);
+    color: #f39c12;
+    border: 1px solid rgba(243, 156, 18, 0.3);
+}
+
+.wkr_order_status.completed {
+    background: rgba(46, 204, 113, 0.15);
+    color: #2ecc71;
+    border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+.wkr_order_status.active {
+    background: rgba(52, 152, 219, 0.15);
+    color: #3498db;
+    border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+/* Спиннер */
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(168, 137, 79, 0.2);
+    border-top-color: #A8894F;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 15px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.wkr_dash_load {
+    text-align: center;
+    padding: 60px;
+    color: #A8894F;
+}
+
+/* Адаптация */
+@media (max-width: 768px) {
+    .wkr_dash {
+        padding: 20px;
+    }
+    
+    .wkr_header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .wkr_dash_title {
+        font-size: 22px;
+    }
+    
+    .wkr_prof_card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .wkr_prof_name {
+        font-size: 22px;
+    }
+    
+    .wkr_stats_box {
+        grid-template-columns: 1fr;
+    }
+    
+    .wkr_stat_value {
+        font-size: 28px;
+    }
+    
+    .wkr_level_header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .wkr_order_item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Редактирование имени */
+.name-display {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.edit-name-btn {
+    background: none;
+    border: none;
+    color: #A8894F;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+    transition: all 0.2s;
+}
+
+.edit-name-btn:hover {
+    color: #c49f5c;
+    transform: scale(1.1);
+}
+
+.edit-name-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.edit-name-input {
+    background: #0f2a22;
+    border: 1px solid #A8894F;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.edit-name-input:focus {
+    outline: none;
+    border-color: #c49f5c;
+}
+
+.save-name-btn, .cancel-name-btn {
+    background: #A8894F;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #061c15;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+.save-name-btn:hover, .cancel-name-btn:hover {
+    background: #c49f5c;
+    transform: scale(1.02);
+}
+
+.cancel-name-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.cancel-name-btn:hover {
+    background: #c0392b;
+}

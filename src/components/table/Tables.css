@@ -1,0 +1,992 @@
+/* Tables.css - Mobile Friendly Version */
+
+.tables-page {
+    padding: 24px 32px;
+    background: #f8fafc;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    gap: 16px;
+    text-align: center;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.titlee-area{
+    text-align: center;
+
+}
+
+.titlee-area h1 {
+    margin: 0 0 6px 0;
+    font-size: 28px;
+    font-weight: 600;
+    color: #0a2b22;
+}
+
+.subtitle {
+    color: #6c757d;
+    margin: 0;
+    font-size: 13px;
+}
+
+.add-table-btn,
+.reset-btn,
+.free-selected-btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.add-table-btn {
+    background: #2c7a5e;
+    color: white;
+}
+
+.add-table-btn:hover {
+    background: #1e5a45;
+    transform: translateY(-1px);
+}
+
+.reset-btn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.reset-btn:hover {
+    background: #cbd5e1;
+    transform: translateY(-1px);
+}
+
+.free-selected-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.free-selected-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+/* Stats Row - исправлено для мобильных */
+.stats-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: white;
+    padding: 14px 20px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+    min-width: 100px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-value {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a2e26;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 12px;
+    color: #7f8c8d;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+/* Container for tables */
+.tables-container {
+    position: relative;
+    border-radius: 16px;
+    background: #f1f5f9;
+    transition: all 0.1s;
+    min-height: 500px;
+    width: 100%;
+}
+
+/* Table Card - Draggable */
+.table-card {
+    background: white;
+    border-radius: 16px;
+    padding: 16px 12px 14px;
+    text-align: center;
+    cursor: grab;
+    border: 2px solid transparent;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s;
+    user-select: none;
+    width: 140px;
+    margin: 8px;
+}
+
+.table-card:active {
+    cursor: grabbing;
+}
+
+.table-card.dragging {
+    opacity: 0.5;
+    cursor: grabbing;
+    z-index: 1000;
+}
+
+.table-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+/* Status border colors */
+.table-card.bosh {
+    border-color: #cbd5e1;
+    background: #ffffff;
+}
+
+.table-card.band {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+
+.table-card.rezerv {
+    border-color: #3b82f6;
+    background: #eff6ff;
+}
+
+.delete-table-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    transition: all 0.2s;
+}
+
+.delete-table-btn:hover {
+    background: #fee2e2;
+    color: #dc2626;
+    transform: scale(1.1);
+}
+
+.qr-table-btn {
+    position: absolute;
+    top: 8px;
+    right: 35px;
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    border-radius: 6px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 10;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.qr-table-btn:hover {
+    background: #f59e0b;
+    transform: scale(1.1);
+    color: white;
+}
+
+.table-number {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.table-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    padding-top: 8px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.seats {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #64748b;
+}
+
+.status-badge {
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-badge.bosh {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.status-badge.band {
+    background: #dc2626;
+    color: white;
+}
+
+.status-badge.rezerv {
+    background: #3b82f6;
+    color: white;
+}
+
+/* Modal styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 16px;
+}
+
+.modal {
+    background: white;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a2e26;
+}
+
+.modal-close {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: none;
+    background: #f1f5f9;
+    font-size: 20px;
+    cursor: pointer;
+    color: #64748b;
+    transition: all 0.2s;
+}
+
+.modal-close:hover {
+    background: #e2e8f0;
+    transform: scale(1.1);
+}
+
+.modal-body {
+    padding: 16px 20px;
+}
+
+.table-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.detail-label {
+    font-weight: 500;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.detail-value {
+    font-weight: 600;
+    font-size: 14px;
+    padding: 3px 12px;
+    border-radius: 16px;
+}
+
+.detail-value.bosh {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.detail-value.band {
+    background: #dc2626;
+    color: white;
+}
+
+.detail-value.rezerv {
+    background: #3b82f6;
+    color: white;
+}
+
+.status-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 20px 20px;
+}
+
+.status-btn {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.status-btn:active {
+    transform: scale(0.98);
+}
+
+.free-btn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.free-btn:hover {
+    background: #cbd5e1;
+}
+
+.occupied-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.occupied-btn:hover {
+    background: #b91c1c;
+}
+
+.reserved-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.reserved-btn:hover {
+    background: #2563eb;
+}
+
+.add-modal {
+    max-width: 450px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #334155;
+    font-size: 13px;
+}
+
+.seats-selector {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.seat-option {
+    width: 50px;
+    padding: 8px 0;
+    border: 1px solid #cbd5e1;
+    background: white;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.seat-option:hover {
+    border-color: #2c7a5e;
+    background: #f0fdf4;
+    transform: scale(1.05);
+}
+
+.seat-option.active {
+    background: #2c7a5e;
+    border-color: #2c7a5e;
+    color: white;
+}
+
+.status-selector {
+    display: flex;
+    gap: 10px;
+}
+
+.status-option {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    background: white;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.free-option.active {
+    border-color: #64748b;
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.occupied-option.active {
+    border-color: #dc2626;
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.reserved-option.active {
+    border-color: #3b82f6;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.modal-footer {
+    display: flex;
+    gap: 10px;
+    padding: 16px 20px 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.cancel-btn,
+.confirm-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.cancel-btn {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.cancel-btn:hover {
+    background: #e2e8f0;
+}
+
+.confirm-btn {
+    background: #2c7a5e;
+    color: white;
+}
+
+.confirm-btn:hover {
+    background: #1e5a45;
+}
+
+.qr-modal .modal-body {
+    padding: 30px;
+    text-align: center;
+}
+
+.download-qr-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #f59e0b;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+    margin-right: 10px;
+}
+
+.download-qr-btn:hover {
+    background: #d97706;
+    transform: scale(1.02);
+}
+
+.copy-link-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #3b82f6;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.copy-link-btn:hover {
+    background: #2563eb;
+    transform: scale(1.02);
+}
+
+/* Scrollbar for container */
+.tables-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.tables-container::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 4px;
+}
+
+.tables-container::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 4px;
+}
+
+/* ========== МОБИЛЬНАЯ АДАПТАЦИЯ ========== */
+
+/* Планшеты */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .tables-page {
+        padding: 20px;
+    }
+
+    .stat-card {
+        min-width: 90px;
+        padding: 12px 16px;
+    }
+
+    .stat-value {
+        font-size: 24px;
+    }
+
+    .table-card {
+        width: 130px;
+        margin: 8px;
+    }
+
+    .table-number {
+        font-size: 32px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 768px) {
+    .tables-page {
+        padding: 12px;
+    }
+
+    .header-section {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+
+    .header-buttons {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .add-table-btn,
+    .reset-btn,
+    .free-selected-btn {
+        justify-content: center;
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .title-area h1 {
+        font-size: 22px;
+        margin-bottom: 4px;
+    }
+
+    .subtitle {
+        font-size: 11px;
+    }
+
+    /* ===== FIX: Статистические карточки на мобильных ===== */
+    .stats-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .stat-card {
+        min-width: auto;
+        padding: 12px 8px;
+        margin: 0;
+    }
+
+    .stat-value {
+        font-size: 22px;
+        margin-bottom: 2px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+        margin-top: 2px;
+    }
+
+    /* Если нужно показать 3 карточки в ряд на больших телефонах */
+    @media (min-width: 480px) {
+        .stats-row {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    /* Если нужно показать 4 карточки в ряд на очень широких телефонах */
+    @media (min-width: 600px) {
+        .stats-row {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    /* Tables container - Grid layout */
+    .tables-container {
+        min-height: auto;
+        padding: 12px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 12px;
+        justify-items: center;
+        align-items: start;
+    }
+
+    .table-card {
+        position: relative !important;
+        width: 100% !important;
+        max-width: 160px;
+        margin: 0;
+        left: auto !important;
+        top: auto !important;
+        transform: none !important;
+    }
+
+    .table-number {
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    .table-info {
+        font-size: 10px;
+        padding-top: 6px;
+    }
+
+    .seats svg {
+        width: 12px;
+        height: 12px;
+    }
+
+    .status-badge {
+        padding: 2px 8px;
+        font-size: 9px;
+    }
+
+    .delete-table-btn,
+    .qr-table-btn {
+        width: 22px;
+        height: 22px;
+        font-size: 11px;
+    }
+
+    .qr-table-btn {
+        right: 30px;
+        top: 6px;
+    }
+
+    .delete-table-btn {
+        right: 6px;
+        top: 6px;
+    }
+
+    /* Модалки на мобильных */
+    .modal {
+        width: 95%;
+        max-width: 95%;
+        border-radius: 16px;
+        margin: 16px;
+    }
+
+    .modal-header {
+        padding: 14px 16px 10px;
+    }
+
+    .modal-header h2 {
+        font-size: 18px;
+    }
+
+    .modal-body {
+        padding: 12px 16px;
+    }
+
+    .table-detail {
+        padding: 8px 0;
+    }
+
+    .detail-label,
+    .detail-value {
+        font-size: 13px;
+    }
+
+    .status-buttons {
+        padding: 0 16px 16px;
+        gap: 8px;
+    }
+
+    .status-btn {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .seats-selector {
+        gap: 6px;
+    }
+
+    .seat-option {
+        width: 45px;
+        padding: 8px 0;
+        font-size: 13px;
+    }
+
+    .status-selector {
+        gap: 6px;
+    }
+
+    .status-option {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .modal-footer {
+        padding: 12px 16px 16px;
+        gap: 8px;
+    }
+
+    .cancel-btn,
+    .confirm-btn {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .qr-modal .modal-body {
+        padding: 20px;
+    }
+
+    .download-qr-btn,
+    .copy-link-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+        margin-top: 10px;
+    }
+}
+
+/* Очень маленькие телефоны (до 380px) */
+@media (max-width: 380px) {
+    .tables-page {
+        padding: 8px;
+    }
+
+    .stats-row {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 8px 6px;
+    }
+
+    .stat-value {
+        font-size: 18px;
+    }
+
+    .stat-label {
+        font-size: 10px;
+    }
+
+    .tables-container {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .table-card {
+        max-width: 130px;
+    }
+
+    .table-number {
+        font-size: 24px;
+    }
+
+    .seat-option {
+        width: 40px;
+        font-size: 12px;
+    }
+}
+
+/* Очень широкие телефоны (от 400px до 768px) */
+@media (min-width: 400px) and (max-width: 768px) {
+    .tables-container {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+
+    .table-card {
+        max-width: 170px;
+    }
+}
+
+/* Альбомная ориентация на телефонах */
+@media (max-width: 768px) and (orientation: landscape) {
+    .tables-page {
+        padding: 10px;
+    }
+
+    .stats-row {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 8px 6px;
+    }
+
+    .stat-value {
+        font-size: 18px;
+    }
+
+    .tables-container {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+        gap: 10px;
+    }
+
+    .table-card {
+        max-width: 140px;
+    }
+
+    .modal {
+        max-height: 80vh;
+    }
+}
+
+/* Touch improvements */
+@media (hover: none) and (pointer: coarse) {
+    .table-card {
+        cursor: default;
+    }
+
+    .table-card:active {
+        transform: scale(0.98);
+    }
+
+    .stat-card:active {
+        transform: scale(0.98);
+    }
+
+    .delete-table-btn,
+    .qr-table-btn,
+    .status-btn,
+    .seat-option,
+    .status-option {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .delete-table-btn:active,
+    .qr-table-btn:active {
+        transform: scale(1.15);
+    }
+
+    .status-btn:active,
+    .seat-option:active,
+    .status-option:active {
+        transform: scale(0.97);
+    }
+}
+
+/* Анимации */
+@keyframes tablePop {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes statPop {
+    from {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.table-card {
+    animation: tablePop 0.2s ease;
+}
+
+.stat-card {
+    animation: statPop 0.3s ease;
+}

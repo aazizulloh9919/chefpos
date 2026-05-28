@@ -1,0 +1,116 @@
+/* Используем те же стили что и в Register */
+.register-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.register-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+}
+
+.register-card h2 {
+    text-align: center;
+    margin: 0 0 8px 0;
+    color: #061c15;
+    font-size: 26px;
+}
+
+.register-card p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.register-card input,
+.register-card select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.2s;
+    box-sizing: border-box;
+}
+
+.register-card input:focus,
+.register-card select:focus {
+    border-color: #A8894F;
+}
+
+.register-card button {
+    width: 100%;
+    padding: 14px;
+    background-color: #A8894F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.register-card button:hover:not(:disabled) {
+    background-color: #8b7542;
+    /* можно убрать, если совсем без hover */
+}
+
+.register-card button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.success-msg {
+    color: #10b981;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.error-msg {
+    color: #ef4444;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.switch-link {
+    margin-top: 24px;
+    margin-bottom: 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+.switch-link a {
+    color: #A8894F;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 30px 20px;
+    }
+}
