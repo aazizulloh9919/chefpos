@@ -3,7 +3,7 @@ workflows:
     name: iOS Capacitor Build
 
     environment:
-      node: 20
+      node: 22
 
     scripts:
       - npm install
