@@ -1,18 +1,81 @@
-# React + Vite
+# ChefPOS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An open-source restaurant management and point-of-sale system built for small and medium-sized businesses.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ChefPOS aims to make restaurant management more accessible by providing an alternative to expensive commercial POS systems.
 
-## React Compiler
+## Features
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Restaurant management dashboard
+- Order management
+- Table management
+- Digital menu management
+- Kitchen display system
+- Staff management
+- Role-based access control
+- Sales reports and analytics
 
-Note: This will impact Vite dev & build performances.
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- HTML & CSS
+- Supabase
+- PostgreSQL
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/aazizulloh9919/chefpos.git
+cd chefpos
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Configure the required environment variables before connecting to the database.
+
+## Development Roadmap
+
+- [ ] Improve UI and UX
+- [ ] Optimize performance
+- [ ] Strengthen application security
+- [ ] Implement automated testing
+- [ ] Improve database architecture
+- [ ] Add multilingual support
+- [ ] Expand documentation
+- [ ] Release a stable version
+
+## Project Status
+
+ChefPOS is currently under active development.
+
+## Contributing
+
+Contributions, bug reports, feature requests, and suggestions are welcome.
+
+## Mission
+
+To make modern restaurant management technology accessible to businesses of all sizes.
+
+## Author
+
+Developed by Azizulloh, an independent developer from Uzbekistan.
+
+## Support
+
+If you find this project useful, consider giving it a star on GitHub.
